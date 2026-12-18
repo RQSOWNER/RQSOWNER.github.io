@@ -24,7 +24,7 @@
 
 
     /* =========================
-       TIKTOK IMAGE PAGE
+       TIKTOK VIDEO PAGE
     ========================== */
 
     #tiktok-page {
@@ -38,7 +38,7 @@
       align-items: center;
     }
 
-    #tiktok-page img {
+    #tiktok-page video {
       width: 100%;
       max-width: 600px;
 
@@ -290,14 +290,24 @@
 
 
   <!-- =========================
-       TIKTOK IMAGE PAGE
+       TIKTOK VIDEO PAGE
   ========================== -->
 
   <div id="tiktok-page">
 
-    <img
-      src="IMG_20260921_190803_022.jpg?v=2"
-      alt="Instruction">
+    <video
+      autoplay
+      muted
+      loop
+      playsinline
+      webkit-playsinline
+      preload="auto">
+
+      <source
+        src="lv_0_20261218124017.mp4"
+        type="video/mp4">
+
+    </video>
 
   </div>
 
@@ -329,7 +339,7 @@
 
         <a
           class="contact-button"
-          href="https://t.me/+n6r20PiDmo1lYTQy"
+          href="https://t.me/+qLEFaP0lJgE4Yjhi"
           target="_blank"
           rel="noopener noreferrer">
 
@@ -362,7 +372,7 @@
 
 
   <!-- =========================
-       DETECT TIKTOK & REDIRECT
+       DETECT TIKTOK
   ========================== -->
 
   <script>
@@ -381,7 +391,9 @@
 
     } else {
 
-      window.location.replace("https://t.me/+n6r20PiDmo1lYTQy");
+      document.getElementById("tiktok-page").style.display = "none";
+
+      document.getElementById("contact-page").style.display = "flex";
 
     }
 
